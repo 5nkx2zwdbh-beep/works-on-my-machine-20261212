@@ -5,6 +5,7 @@ Production is down, the demo was perfect, and exactly one
 laptop on Earth runs this code. The defence rests on a
 technicality: portability was never in the requirements.
 Pure standard library; writes one line and leaves.
+Revised after gate check: opening phrase asserted verbatim.
 """
 
 import os
